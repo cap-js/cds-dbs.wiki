@@ -24,4 +24,11 @@ Things to discuss when "Next Sync" does not have enough items.
 - Duration: 10 min
 - Responsible: all
 - Decision:
-- Link: 
+- Link:
+
+### reCAP Session(s)?
+
+- Duration: 5 min
+- Responsible: all
+- Decision:
+- Link
