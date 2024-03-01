@@ -19,6 +19,13 @@ Things to discuss when "Next Sync" does not have enough items.
 
 ## 2024-03-04
 
+### Parameterized views
+
+- Duration: 30 min
+- Responsible: Bob & Patrice
+- Link: https://github.com/cap-js/cds-dbs/pull/488
+- Decision:
+
 ### How to handle [postgres issues flood](https://github.com/cap-js/cds-dbs/issues?q=is%3Aissue+is%3Aopen+label%3Apostgres)
 
 - Duration: 10 min
