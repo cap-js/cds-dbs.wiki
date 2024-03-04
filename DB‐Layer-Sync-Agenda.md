@@ -30,7 +30,7 @@ Things to discuss when "Next Sync" does not have enough items.
 
 - Duration: 10 min
 - Responsible: Bob & Patrice & Daniel
-- Link: https://github.tools.sap/cap/issues/issues/15449#issuecomment-5567546
+- Link:
 - Decision:
 
 ### How to handle [postgres issues](https://github.com/cap-js/cds-dbs/issues?q=is%3Aissue+is%3Aopen+label%3Apostgres)
