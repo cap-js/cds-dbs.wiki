@@ -19,12 +19,23 @@ Things to discuss when "Next Sync" does not have enough items.
 
 ## 2024-03-04
 
+### Automatically keep dependencies up2date
+
+- Duration: 5 min
+- Responsible: Johannes
+- Link: https://github.com/cap-js/cds-dbs/pull/490
+- Decision: Do it
+
+
 ### Parameterized views
 
 - Duration: 30 min
 - Responsible: Bob & Patrice
 - Link: https://github.com/cap-js/cds-dbs/pull/488
 - Decision:
+  * Compiler removes beta and allows views with params
+  * document limitations in runtimes (Write operations, Deep operations...)
+  * sync with java RT: what do they support? → also sync on documentation
 
 ### make cds.infer work with joins
 
