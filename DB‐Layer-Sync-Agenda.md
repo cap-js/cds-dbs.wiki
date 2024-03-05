@@ -42,7 +42,13 @@ Things to discuss when "Next Sync" does not have enough items.
 
 - Duration: 5 min
 - Responsible: all
-- link: https://github.com/cap-js/cds-dbs/issues/423#issuecomment-1914588468
+- Link: https://github.com/cap-js/cds-dbs/issues/423#issuecomment-1914588468
+- Decision:
+
+### Whats the state of `Deep UPDATE loses track of relationships`
+- Duration: 5 min
+- Responsible: all
+- Link: https://github.com/cap-js/cds-dbs/issues/411
 - Decision:
 
 ## 2024-03-04
