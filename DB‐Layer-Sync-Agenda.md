@@ -17,6 +17,34 @@ Things to discuss when "Next Sync" does not have enough items.
 
 ## Next Sync
 
+### make cds.infer work with joins
+
+- Duration: 10 min
+- Responsible: Bob & Patrice & Daniel
+- Link:
+- Decision:
+
+### How to handle [postgres issues](https://github.com/cap-js/cds-dbs/issues?q=is%3Aissue+is%3Aopen+label%3Apostgres)
+
+- Duration: 5 min
+- Responsible: all
+- Decision:
+- Link:
+
+### reCAP Session(s)?
+
+- Duration: 5 min
+- Responsible: all
+- Decision:
+- Link:
+
+### Add pool configuration to `/docs`?
+
+- Duration: 5 min
+- Responsible: all
+- link: https://github.com/cap-js/cds-dbs/issues/423#issuecomment-1914588468
+- Decision:
+
 ## 2024-03-04
 
 ### Automatically keep dependencies up2date
@@ -24,8 +52,7 @@ Things to discuss when "Next Sync" does not have enough items.
 - Duration: 5 min
 - Responsible: Johannes
 - Link: https://github.com/cap-js/cds-dbs/pull/490
-- Decision: Do it
-
+- Decision: Do it → https://github.com/cap-js/cds-dbs/pull/495
 
 ### Parameterized views
 
@@ -37,23 +64,3 @@ Things to discuss when "Next Sync" does not have enough items.
   * document limitations in runtimes (Write operations, Deep operations...)
   * sync with java RT: what do they support? → also sync on documentation
 
-### make cds.infer work with joins
-
-- Duration: 10 min
-- Responsible: Bob & Patrice & Daniel
-- Link:
-- Decision:
-
-### How to handle [postgres issues](https://github.com/cap-js/cds-dbs/issues?q=is%3Aissue+is%3Aopen+label%3Apostgres)
-
-- Duration: 10 min
-- Responsible: all
-- Decision:
-- Link:
-
-### reCAP Session(s)?
-
-- Duration: 5 min
-- Responsible: all
-- Decision:
-- Link
