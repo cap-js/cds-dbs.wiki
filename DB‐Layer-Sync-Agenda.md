@@ -50,6 +50,9 @@ Things to discuss when "Next Sync" does not have enough items.
 - Responsible: all
 - Link: https://github.com/cap-js/cds-dbs/issues/423#issuecomment-1914588468
 - Decision:
+ + Find better default max pool size for postgres and align with other dbs
+ + Update troubleshooting docs re pool timeout error messages, Steffen / Sebastian
+
 
 ### Whats the state of `Deep UPDATE loses track of relationships`
 - Duration: 5 min
