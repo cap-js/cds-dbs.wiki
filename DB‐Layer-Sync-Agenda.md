@@ -28,7 +28,7 @@ Things to discuss when "Next Sync" does not have enough items.
 - Duration: 10 min
 - Responsible: Bob & Patrice & Daniel
 - Link: https://github.tools.sap/cap/cds/pull/3971/files#diff-db08970c1dd2813413de0f2569564d2358c6df1eb227813652bce2cb09dc1b8a
-- Decision: Close [PR](https://github.tools.sap/cap/cds/pull/3971/files#diff-db08970c1dd2813413de0f2569564d2358c6df1eb227813652bce2cb09dc1b8a), we do not set the `target` to the first arg of the join args, but use a generic cds.entity as prototype → Johannes
+- Decision: Close [PR](https://github.tools.sap/cap/cds/pull/3971/files#diff-db08970c1dd2813413de0f2569564d2358c6df1eb227813652bce2cb09dc1b8a), we do not set the `target` to the first arg of the join args, but use a generic cds.entity as prototype → **Johannes**
 
 ### How to handle [postgres issues](https://github.com/cap-js/cds-dbs/issues?q=is%3Aissue+is%3Aopen+label%3Apostgres)
 
@@ -36,7 +36,7 @@ Things to discuss when "Next Sync" does not have enough items.
 - Responsible: all
 - Decision:
   + We can't help everyone in every scenario, it is okay if issues stay open for a while. 
-  + during reCAP we can suggest a technical committee, including externals especially for PG. → Meet regularly and sync on community, features, issues, …
+  + during reCAP we can suggest a technical committee, including externals especially for PG. → Meet regularly and sync on community, features, issues, … → **Patrice**
   
 - Link:
 
@@ -44,7 +44,7 @@ Things to discuss when "Next Sync" does not have enough items.
 
 - Duration: 5 min
 - Responsible: all
-- Decision: Mail to Sebastian → we want a 40 minute timeslot for promoting the new dbs → Patrice
+- Decision: Mail to Sebastian → we want a 40 minute timeslot for promoting the new dbs → **Patrice**
 
 ### Add pool configuration to `/docs`?
 
@@ -53,7 +53,7 @@ Things to discuss when "Next Sync" does not have enough items.
 - Link: https://github.com/cap-js/cds-dbs/issues/423#issuecomment-1914588468
 - Decision:
  + Find better default max pool size for postgres and align with other dbs
- + Update troubleshooting docs re pool timeout error messages, Steffen / Sebastian
+ + Update troubleshooting docs re pool timeout error messages, **Steffen** / **Sebastian**
 
 ### Parameterized views
 
@@ -64,7 +64,7 @@ Things to discuss when "Next Sync" does not have enough items.
   * Compiler removes beta and allows views with params
   * document limitations in runtimes (Write operations, Deep operations...) → Johannes
   * sync with java RT: what do they support? → also sync on documentation → Patrice
-  * alternative for `sqlite`? → Bob
+  * alternative for `sqlite`? → **Bob**
 
 ### Whats the state of `Deep UPDATE loses track of relationships`
 - Duration: 5 min
