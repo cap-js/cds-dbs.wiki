@@ -22,6 +22,7 @@ Things to discuss when "Next Sync" does not have enough items.
 - Duration: 10 min
 - Responsible: Patrice / Lars
 - Link: https://github.com/cap-js/cds-dbs/pull/524
+- Decision: we need to do it that way. Those queries are e.g. used in sflights analytical list page.
 
 ### make cds.infer work with joins
 
