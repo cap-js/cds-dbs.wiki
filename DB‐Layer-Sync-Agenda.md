@@ -27,8 +27,8 @@ Things to discuss when "Next Sync" does not have enough items.
 
 - Duration: 10 min
 - Responsible: Bob & Patrice & Daniel
-- Link:
-- Decision:
+- Link: https://github.tools.sap/cap/cds/pull/3971/files#diff-db08970c1dd2813413de0f2569564d2358c6df1eb227813652bce2cb09dc1b8a
+- Decision: Close [PR](https://github.tools.sap/cap/cds/pull/3971/files#diff-db08970c1dd2813413de0f2569564d2358c6df1eb227813652bce2cb09dc1b8a), we do not set the `target` to the first arg of the join args, but use a generic cds.entity as prototype → Johannes
 
 ### How to handle [postgres issues](https://github.com/cap-js/cds-dbs/issues?q=is%3Aissue+is%3Aopen+label%3Apostgres)
 
