@@ -17,6 +17,12 @@ Things to discuss when "Next Sync" does not have enough items.
 
 ## Next Sync
 
+### search with aggregations
+
+- Duration: 10 min
+- Responsible: Patrice / Lars
+- Link: https://github.com/cap-js/cds-dbs/pull/524
+
 ### make cds.infer work with joins
 
 - Duration: 10 min
