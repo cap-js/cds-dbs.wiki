@@ -35,14 +35,16 @@ Things to discuss when "Next Sync" does not have enough items.
 - Duration: 5 min
 - Responsible: all
 - Decision:
+  + We can't help everyone in every scenario, it is okay if issues stay open for a while. 
+  + during reCAP we can suggest a technical committee, including externals especially for PG. → Meet regularly and sync on community, features, issues, …
+  
 - Link:
 
 ### reCAP Session(s)?
 
 - Duration: 5 min
 - Responsible: all
-- Decision:
-- Link:
+- Decision: Mail to Sebastian → we want a 40 minute timeslot for promoting the new dbs → Patrice
 
 ### Add pool configuration to `/docs`?
 
@@ -53,6 +55,16 @@ Things to discuss when "Next Sync" does not have enough items.
  + Find better default max pool size for postgres and align with other dbs
  + Update troubleshooting docs re pool timeout error messages, Steffen / Sebastian
 
+### Parameterized views
+
+- Duration: 30 min
+- Responsible: Bob & Patrice
+- Link: https://github.com/cap-js/cds-dbs/pull/488
+- Decision:
+  * Compiler removes beta and allows views with params
+  * document limitations in runtimes (Write operations, Deep operations...) → Johannes
+  * sync with java RT: what do they support? → also sync on documentation → Patrice
+  * alternative for `sqlite`? → Bob
 
 ### Whats the state of `Deep UPDATE loses track of relationships`
 - Duration: 5 min
@@ -69,13 +81,4 @@ Things to discuss when "Next Sync" does not have enough items.
 - Link: https://github.com/cap-js/cds-dbs/pull/490
 - Decision: Do it → https://github.com/cap-js/cds-dbs/pull/495
 
-### Parameterized views
-
-- Duration: 30 min
-- Responsible: Bob & Patrice
-- Link: https://github.com/cap-js/cds-dbs/pull/488
-- Decision:
-  * Compiler removes beta and allows views with params
-  * document limitations in runtimes (Write operations, Deep operations...)
-  * sync with java RT: what do they support? → also sync on documentation
 
