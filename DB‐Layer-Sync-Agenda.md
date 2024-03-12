@@ -14,8 +14,26 @@ Please add new topics __at the top__ of the document under [Topic Pool](#topic-p
 Things to discuss when "Next Sync" does not have enough items.
 
 --------------------
-
 ## Next Sync
+
+### Parameterized views
+
+- Duration: 30 min
+- Responsible: Bob & Patrice
+- Link: https://github.com/cap-js/cds-dbs/pull/488
+- Decision:
+  * Compiler removes beta and allows views with params
+  * document limitations in runtimes (Write operations, Deep operations...) → Johannes
+  * sync with java RT: what do they support? → also sync on documentation → Patrice
+  * alternative for `sqlite`? → **Bob**
+
+### Whats the state of `Deep UPDATE loses track of relationships`
+- Duration: 5 min
+- Responsible: all
+- Link: https://github.com/cap-js/cds-dbs/issues/411
+- Decision:
+
+## 2024-03-11
 
 ### search with aggregations
 
@@ -38,8 +56,6 @@ Things to discuss when "Next Sync" does not have enough items.
 - Decision:
   + We can't help everyone in every scenario, it is okay if issues stay open for a while. 
   + during reCAP we can suggest a technical committee, including externals especially for PG. → Meet regularly and sync on community, features, issues, … → **Patrice**
-  
-- Link:
 
 ### reCAP Session(s)?
 
@@ -55,23 +71,6 @@ Things to discuss when "Next Sync" does not have enough items.
 - Decision:
  + Find better default max pool size for postgres and align with other dbs
  + Update troubleshooting docs re pool timeout error messages, **Steffen** / **Sebastian**
-
-### Parameterized views
-
-- Duration: 30 min
-- Responsible: Bob & Patrice
-- Link: https://github.com/cap-js/cds-dbs/pull/488
-- Decision:
-  * Compiler removes beta and allows views with params
-  * document limitations in runtimes (Write operations, Deep operations...) → Johannes
-  * sync with java RT: what do they support? → also sync on documentation → Patrice
-  * alternative for `sqlite`? → **Bob**
-
-### Whats the state of `Deep UPDATE loses track of relationships`
-- Duration: 5 min
-- Responsible: all
-- Link: https://github.com/cap-js/cds-dbs/issues/411
-- Decision:
 
 ## 2024-03-04
 
