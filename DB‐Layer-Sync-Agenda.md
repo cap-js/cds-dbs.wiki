@@ -16,6 +16,13 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### use compilers keywords via cds (cds needs to export `postgres` and `hana` keywords like it does for `sqlite`)
+
+- Duration: 10 min
+- Responsible: Patrice
+- Link: https://github.com/cap-js/cds-dbs/pull/526 && https://github.com/cap-js/cds-dbs/pull/525
+- Decision:
+
 ### Parameterized views
 
 - Duration: 30 min
