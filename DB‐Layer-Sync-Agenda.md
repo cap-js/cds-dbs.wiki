@@ -16,6 +16,13 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### Support deep delete for queries like:
+
+```js
+await cds.delete({ ref: [E.name], as: 'a' }).where(`value1 < 10`)
+         .where({ 'not exists': cds.read(E, ['1']).alias('b').where('b.value1 = a.value1 AND b.value2 >= 10')})
+```
+
 ### use compilers keywords via cds (cds needs to export `postgres` and `hana` keywords like it does for `sqlite`)
 
 - Duration: 10 min
