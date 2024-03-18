@@ -23,12 +23,29 @@ await cds.delete({ ref: [E.name], as: 'a' }).where(`value1 < 10`)
          .where({ 'not exists': cds.read(E, ['1']).alias('b').where('b.value1 = a.value1 AND b.value2 >= 10')})
 ```
 
+- Duration: 10 min
+- Responsible: Johannes
+- Link: snow ticket
+- Decision: Children should be deleted; Johannes will build a test for this. Was this supported before??
+
+
 ### `array of` - who normalizes to `[]`?
 At the moment, this is done by the protocol adapter.
 However, that should be solved by the database. Can compiler generate a default value?
 
+- Duration: 10 min
+- Responsible: All
+- Link: https://docs.oasis-open.org/odata/odata-json-format/v4.01/odata-json-format-v4.01.html#_Toc38457755
+- Decision:
+  + Ask Ralph how this is represented in ODATA → Johannes
+  + `default` values for arrayed type → spec meeting → Patrice
+
 ### AFC Incoming Issues
 
+- Duration:
+- Responsible:
+- Link:
+- Decision:
 
 ### use compilers keywords via cds (cds needs to export `postgres` and `hana` keywords like it does for `sqlite`)
 
