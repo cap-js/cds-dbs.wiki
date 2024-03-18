@@ -52,7 +52,7 @@ However, that should be solved by the database. Can compiler generate a default 
 - Duration: 5 min
 - Responsible: all
 - Link: https://github.com/cap-js/cds-dbs/issues/411
-- Decision:
+- Decision: → Not so bad, old DB behaves alike. We create children without parents in the worst case.
 
 ## 2024-03-11
 
