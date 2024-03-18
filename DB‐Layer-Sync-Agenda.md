@@ -47,6 +47,7 @@ However, that should be solved by the database. Can compiler generate a default 
   * document limitations in runtimes (Write operations, Deep operations...) → Johannes
   * sync with java RT: what do they support? → also sync on documentation → Patrice
   * alternative for `sqlite`? → **Bob**
+  * → We could use session variables for each view and use them whereever the parameters are followed
 
 ### Whats the state of `Deep UPDATE loses track of relationships`
 - Duration: 5 min
