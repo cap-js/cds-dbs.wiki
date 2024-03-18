@@ -23,6 +23,13 @@ await cds.delete({ ref: [E.name], as: 'a' }).where(`value1 < 10`)
          .where({ 'not exists': cds.read(E, ['1']).alias('b').where('b.value1 = a.value1 AND b.value2 >= 10')})
 ```
 
+### `array of` - who normalizes to `[]`?
+At the moment, this is done by the protocol adapter.
+However, that should be solved by the database. Can compiler generate a default value?
+
+### AFC Incoming Issues
+
+
 ### use compilers keywords via cds (cds needs to export `postgres` and `hana` keywords like it does for `sqlite`)
 
 - Duration: 10 min
