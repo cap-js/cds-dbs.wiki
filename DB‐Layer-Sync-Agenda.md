@@ -16,7 +16,6 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
-## 2024-03-18
 
 ### Affected rows for deep
 
@@ -31,6 +30,8 @@ Mail by Daniel
 
 - Duration: 10 min
 - Responsible: Johannes
+
+## 2024-03-18
 
 ### Support deep delete for queries like:
 
