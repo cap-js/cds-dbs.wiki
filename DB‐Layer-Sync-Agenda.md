@@ -16,6 +16,13 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### deep search
+
+https://github.com/cap-js/cds-dbs/pull/252
+
+- Duration: 10 min
+- Responsible: Johannes
+
 ### quoted mode
 
 - Duration: 10 min
