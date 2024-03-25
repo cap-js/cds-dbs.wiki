@@ -18,6 +18,20 @@ Things to discuss when "Next Sync" does not have enough items.
 
 ## 2024-03-18
 
+### Affected rows for deep
+
+https://github.com/cap-js/cds-dbs/pull/520/files
+
+- Duration: 10 min
+- Responsible: Johannes
+
+### SFlight performance
+
+Mail by Daniel
+
+- Duration: 10 min
+- Responsible: Johannes
+
 ### Support deep delete for queries like:
 
 ```js
