@@ -16,6 +16,10 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### quoted mode
+
+- Duration: 10 min
+- Responsible: Johannes
 
 ### Affected rows for deep
 
