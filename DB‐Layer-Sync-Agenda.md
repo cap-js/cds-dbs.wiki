@@ -55,6 +55,8 @@ await cds.delete({ ref: [E.name], as: 'a' }).where(`value1 < 10`)
 - Responsible: Johannes
 - Link: snow ticket
 - Decision: Children should be deleted; Johannes will build a test for this. Was this supported before??
+→ https://github.com/cap-js/cds-dbs/pull/571
+→ according to issue creator, it worked before.
 
 
 ### `array of` - who normalizes to `[]`?
