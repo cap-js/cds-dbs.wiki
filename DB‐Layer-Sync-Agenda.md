@@ -16,6 +16,17 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+
+### very deeply nested expand queries as result of a PUT
+
+see test 'PUT delete deep composition must not affect other same level composition in response' in runtime: `cds/tests/_runtime/odata/__tests__/integration/complexAssociationsAndCompositions.test.js`
+
+→ A huge CQN is produced which leds to a hung up SQL Service, probably due to `cqn4sql` not terminating.
+
+- Duration: 15 min
+- Responsible: Lars / Patrice
+- Link: https://github.com/cap-js/cds-dbs/pull/576
+
 ### deep search
 
 https://github.com/cap-js/cds-dbs/pull/252
