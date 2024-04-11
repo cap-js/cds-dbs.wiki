@@ -16,6 +16,14 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+## Enabling On-Premise Database Connections through the Cloud with New Proxy Configuration Feature in @cap-js/postgres
+
+Federico has successfully developed a solution for connecting to an on-premise database through the cloud by using a socket as a proxy. This approach involves redirecting the database connection to the Cloud Connector via a destination service, thereby reaching the on-premise system without directly involving the Postgres connector. Federico suggests integrating the ability to specify a destination in the database configuration into the @cap-js/postgres package. This would allow the pg client to initiate a socket connection based on the destination, rather than the standard hostname and port configuration.
+
+- Duration: 15 min
+- Responsible: POs
+- Link: https://github.com/cap-js/cds-dbs/issues/523#issuecomment-2045517520
+
 
 ### very deeply nested expand queries as result of a PUT
 
