@@ -16,37 +16,6 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
-## Enabling On-Premise Database Connections through the Cloud with New Proxy Configuration Feature in @cap-js/postgres
-
-Federico has successfully developed a solution for connecting to an on-premise database through the cloud by using a socket as a proxy. This approach involves redirecting the database connection to the Cloud Connector via a destination service, thereby reaching the on-premise system without directly involving the Postgres connector. Federico suggests integrating the ability to specify a destination in the database configuration into the @cap-js/postgres package. This would allow the pg client to initiate a socket connection based on the destination, rather than the standard hostname and port configuration.
-
-- Duration: 15 min
-- Responsible: POs
-- Link: https://github.com/cap-js/cds-dbs/issues/523#issuecomment-2045517520
-
-
-### very deeply nested expand queries as result of a PUT
-
-see test 'PUT delete deep composition must not affect other same level composition in response' in runtime: `cds/tests/_runtime/odata/__tests__/integration/complexAssociationsAndCompositions.test.js`
-
-→ A huge CQN is produced which leds to a hung up SQL Service, probably due to `cqn4sql` not terminating.
-
-- Duration: 15 min
-- Responsible: Lars / Patrice
-- Link: https://github.com/cap-js/cds-dbs/pull/576
-
-### deep search
-
-https://github.com/cap-js/cds-dbs/pull/252
-
-- Duration: 10 min
-- Responsible: Johannes
-
-### quoted mode
-
-- Duration: 10 min
-- Responsible: Johannes
-
 ### Affected rows for deep
 
 https://github.com/cap-js/cds-dbs/pull/520/files
@@ -60,6 +29,43 @@ Mail by Daniel
 
 - Duration: 10 min
 - Responsible: Johannes
+
+## 2024-04-15
+
+## Enabling On-Premise Database Connections through the Cloud with New Proxy Configuration Feature in @cap-js/postgres
+
+Federico has successfully developed a solution for connecting to an on-premise database through the cloud by using a socket as a proxy. This approach involves redirecting the database connection to the Cloud Connector via a destination service, thereby reaching the on-premise system without directly involving the Postgres connector. Federico suggests integrating the ability to specify a destination in the database configuration into the @cap-js/postgres package. This would allow the pg client to initiate a socket connection based on the destination, rather than the standard hostname and port configuration.
+
+- Duration: 15 min
+- Responsible: POs
+- Link: https://github.com/cap-js/cds-dbs/issues/523#issuecomment-2045517520
+- Decision: see https://github.com/cap-js/cds-dbs/issues/523#issuecomment-2056931479
+
+
+### very deeply nested expand queries as result of a PUT
+
+see test 'PUT delete deep composition must not affect other same level composition in response' in runtime: `cds/tests/_runtime/odata/__tests__/integration/complexAssociationsAndCompositions.test.js`
+
+→ A huge CQN is produced which leds to a hung up SQL Service, probably due to `cqn4sql` not terminating.
+
+- Duration: 15 min
+- Responsible: Lars / Patrice
+- Link: https://github.com/cap-js/cds-dbs/pull/576
+- Decision: This must be handled already by `deep-queries.js`, we should not construct a query like this. However, we could use recursive queries for models like this to push down the handling of the nested data to the database. This will require some more effort.
+
+### deep search
+
+https://github.com/cap-js/cds-dbs/pull/252
+
+- Duration: 10 min
+- Responsible: Johannes
+- Decision: Now that we have `@cap-js/hana`, we could make use of this feature → DO IT
+
+### quoted mode
+
+- Duration: 10 min
+- Responsible: Johannes
+- Decision: We will add a quoted mode.
 
 ## 2024-03-18
 
