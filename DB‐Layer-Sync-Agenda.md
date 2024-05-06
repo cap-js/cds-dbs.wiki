@@ -16,6 +16,12 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### Why do we need `fewerLocalizedViews` in the lean-draft tests (in cds)
+
+see https://github.com/cap-js/cds-dbs/pull/627
+→ this blocks us from upgrading to `cds@7.9.0` with `cap-js/hana`
+
+
 ### Affected rows for deep
 
 https://github.com/cap-js/cds-dbs/pull/520/files
