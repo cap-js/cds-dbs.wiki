@@ -29,6 +29,20 @@ https://github.com/cap-js/cds-dbs/pull/520/files
 - Duration: 10 min
 - Responsible: Johannes
 
+### Timestamp normalization during WRITE
+
+https://github.com/cap-js/cds-dbs/pull/606
+
+- Duration: 10 min
+- Responsible: Johannes/Bob
+
+### hdb/hana issue for streaming blob in and out within same transaction
+
+https://github.com/cap-js/cds-dbs/pull/561
+
+- Duration: 20 min
+- Responsible: Johannes/Bob
+
 ### SFlight performance
 
 Mail by Daniel
