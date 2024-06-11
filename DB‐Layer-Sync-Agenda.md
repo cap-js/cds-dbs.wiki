@@ -16,6 +16,15 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### search with multiple words
+
+→ brought up again by cap/issues/issues/16138
+- [discussion on a pr implementing this feature by @D050513](https://github.com/cap-js/cds-dbs/pull/132#issuecomment-1766779882)
+- and the [related issue in our repository](https://github.com/cap-js/cds-dbs/issues/127)
+
+- Duration: 10 min
+- Responsible: POs
+
 ### Why do we need `fewerLocalizedViews` in the lean-draft tests (in cds)
 
 see https://github.com/cap-js/cds-dbs/pull/627
@@ -43,7 +52,7 @@ https://github.com/cap-js/cds-dbs/pull/561
 - Duration: 20 min
 - Responsible: Johannes/Bob
 
-### SFlight performance
+### SFlight performance -- is this still relevant?
 
 Mail by Daniel
 
