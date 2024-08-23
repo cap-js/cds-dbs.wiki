@@ -16,34 +16,14 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
-### search with multiple words
+### unified way of skipping non-persistent csn elements
+https://github.com/cap-js/cds-dbs/pull/408
 
-→ brought up again by cap/issues/issues/16138
-- [discussion on a pr implementing this feature by @D050513](https://github.com/cap-js/cds-dbs/pull/132#issuecomment-1766779882)
-- and the [related issue in our repository](https://github.com/cap-js/cds-dbs/issues/127)
+### hana native types
+hana-native types like hana.REAL, see internal issue
 
-- Duration: 10 min
-- Responsible: POs
-
-### Why do we need `fewerLocalizedViews` in the lean-draft tests (in cds)
-
-see https://github.com/cap-js/cds-dbs/pull/627
-→ this blocks us from upgrading to `cds@7.9.0` with `cap-js/hana`
-
-
-### Affected rows for deep
-
-https://github.com/cap-js/cds-dbs/pull/520/files
-
-- Duration: 10 min
-- Responsible: Johannes
-
-### Timestamp normalization during WRITE
-
-https://github.com/cap-js/cds-dbs/pull/606
-
-- Duration: 10 min
-- Responsible: Johannes/Bob
+### postgres specific connection issues
+see internal issue + mail
 
 ### hdb/hana issue for streaming blob in and out within same transaction
 
@@ -51,13 +31,6 @@ https://github.com/cap-js/cds-dbs/pull/561
 
 - Duration: 20 min
 - Responsible: Johannes/Bob
-
-### SFlight performance -- is this still relevant?
-
-Mail by Daniel
-
-- Duration: 10 min
-- Responsible: Johannes
 
 ## 2024-04-15
 
