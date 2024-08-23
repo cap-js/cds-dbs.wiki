@@ -21,6 +21,7 @@ https://github.com/cap-js/cds-dbs/pull/408
 
 ### hana native types
 hana-native types like hana.REAL, see internal issue
+also related https://github.com/cap-js/cds-dbs/issues/769
 
 ### postgres specific connection issues
 see internal issue + mail
