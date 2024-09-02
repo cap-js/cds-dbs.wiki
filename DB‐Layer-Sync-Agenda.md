@@ -18,19 +18,24 @@ Things to discuss when "Next Sync" does not have enough items.
 
 https://github.com/cap-js/cds-dbs/pull/425
 
+## 2024-08-25
+
 ### hana native types
 hana-native types like hana.REAL, see internal issue
 also related https://github.com/cap-js/cds-dbs/issues/769
 
+→ accepted, to be supported with enxt version
+
 ### postgres specific connection issues
 see internal issue + mail
+
+→ seems like weird setup
 
 ### hdb/hana issue for streaming blob in and out within same transaction
 
 https://github.com/cap-js/cds-dbs/pull/561
 
-- Duration: 20 min
-- Responsible: Johannes/Bob
+→ cdsnode bli created to implement a workaround
 
 ## 2024-04-15
 
