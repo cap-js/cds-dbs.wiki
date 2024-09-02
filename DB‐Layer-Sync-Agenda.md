@@ -16,8 +16,7 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
-### unified way of skipping non-persistent csn elements
-https://github.com/cap-js/cds-dbs/pull/408
+https://github.com/cap-js/cds-dbs/pull/425
 
 ### hana native types
 hana-native types like hana.REAL, see internal issue
