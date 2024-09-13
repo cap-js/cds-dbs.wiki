@@ -17,6 +17,8 @@ Things to discuss when "Next Sync" does not have enough items.
 
 Have a look at https://github.com/cap-js/cds-dbs/pull/676.
 
+### NOT IN as operator
+
 --------------------
 ## Next Sync
 
