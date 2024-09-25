@@ -31,6 +31,10 @@ Things to discuss when "Next Sync" does not have enough items.
 - https://github.com/cap-js/cds-dbs/issues/788
 - https://github.com/cap-js/cds-dbs/issues/811
 
+### Race Condition in `hana/stream.test.js`?
+
+- <https://github.com/cap-js/cds-dbs/actions/runs/11037104131/job/30657165183?pr=798>
+
 ## 2024-08-25
 
 ### hana native types
