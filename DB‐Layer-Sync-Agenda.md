@@ -28,6 +28,9 @@ Have a look at https://github.com/cap-js/cds-dbs/pull/676.
 
 ### Go over open issues
 
+https://github.com/cap-js/cds-dbs/issues/788
+https://github.com/cap-js/cds-dbs/issues/811
+
 ## 2024-08-25
 
 ### hana native types
