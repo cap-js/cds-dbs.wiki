@@ -18,18 +18,18 @@ Things to discuss when "Next Sync" does not have enough items.
 
 ### Unified UPSERT PR
 
-https://github.com/cap-js/cds-dbs/pull/425
+- https://github.com/cap-js/cds-dbs/pull/425
 
 ### `DELETE` and `UPDATE` without `where` clause
 
-Have a look at https://github.com/cap-js/cds-dbs/pull/676.
+- Have a look at https://github.com/cap-js/cds-dbs/pull/676.
 
 ### NOT IN as operator
 
 ### Go over open issues
 
-https://github.com/cap-js/cds-dbs/issues/788
-https://github.com/cap-js/cds-dbs/issues/811
+- https://github.com/cap-js/cds-dbs/issues/788
+- https://github.com/cap-js/cds-dbs/issues/811
 
 ## 2024-08-25
 
