@@ -16,6 +16,26 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### $count queries with assocs?
+
+- <http://localhost:4004/admin/Authors?$filter=books/$count%20ge%201> leads to
+
+```json5
+{
+  "func": "count",
+  "as": "$count",
+  "args": [
+    {
+      "ref": [
+        "books" // assocs are not allowed as values for expressions
+      ]
+    }
+  ]
+}
+```
+
+→ Maybe construct a subquery and count returned rows
+
 ### Unified UPSERT PR
 
 - https://github.com/cap-js/cds-dbs/pull/425
@@ -30,6 +50,8 @@ Things to discuss when "Next Sync" does not have enough items.
 
 - https://github.com/cap-js/cds-dbs/issues/788
 - https://github.com/cap-js/cds-dbs/issues/811
+
+## 2024-09-30
 
 ### Race Condition in `hana/stream.test.js`?
 
