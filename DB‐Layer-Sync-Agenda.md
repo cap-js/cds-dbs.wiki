@@ -16,6 +16,14 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### db.model
+
+Ad-hoc services are depending upon undefined behaviors.
+
+```
+const db = await cds.deploy ('<filename>') .to ('sqlite::memory:')
+```
+
 ### $count queries with assocs?
 
 - <http://localhost:4004/admin/Authors?$filter=books/$count%20ge%201> leads to
