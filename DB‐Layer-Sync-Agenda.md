@@ -16,6 +16,64 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### path expressions within infix filters
+
+#### **Problem:**
+OData queries may lead to queries like:
+```cds
+SELECT from Authors where exists books[genre.name = 'Thriller']
+```
+We generally reject path expressions within infix filter conditions… 
+
+In [this POC](https://github.com/cap-js/cds-dbs/pull/875) the subquery for the `exists books` is enriched
+with the filter condition (`genre.name = 'Thriller'`):
+```cds
+SELECT from Authors as Authors where exists (
+  SELECT 1 from Books as books where books.author_ID = Authors.ID AND genre.name = 'Thriller'
+)
+```
+→ This query is then again transformed by `cqn4sql` to get the proper joins in the sub-select
+→ This approach is a quick-win to enable the queries which used to be working with cds7 (due to native hana assocs)
+
+→ There is a better approach, which probably performs better. The initial query could be re-written to:
+
+```cds
+SELECT from Authors where exists books[exists genre[name = 'Thriller']]
+```
+
+This concept of pre-pending `exists` predicates before path expressions and re-writing them into filter conditions could generally
+be applied to path-expression in `where` clauses, see the next section.
+
+#### **Another Problem and further optimizations**:
+Given this query:
+```cds
+SELECT from Authors where books.title LIKE '%Potter%'`
+```
+will return the same `Authors.ID` multiple times for each `Harry Potter` book → We get the same ID 7 times…
+
+It is safe to say that a path expression (especially following a `to-many` association) implies an `exists` semantic.
+
+The above query is better expressed as
+```cds
+SELECT from Authors where exists books[title LIKE '%Potter%']
+```
+as this will match an author only once, even if this author has multiple books which would satisfy the condition.
+
+So we could re-write the initial query and prepend the `exists` predicate in front of the path expression and re-write the condition into
+a filter for the assoc following the exists.
+
+- It is not trivial to do so, what about
+```cds
+SELECT from Authors where toLower( books.title ) LIKE '%potter%'
+```
+- → the query could be re-written to
+```cds
+SELECT from Authors where exists books[ toLower(title) LIKE '%potter%' ]
+```
+
+is this worth the effort?
+
+
 ### db.model
 
 Ad-hoc services are depending upon undefined behaviors.
@@ -43,6 +101,10 @@ const db = await cds.deploy ('<filename>') .to ('sqlite::memory:')
 ```
 
 → Maybe construct a subquery and count returned rows
+
+
+## 2024-10-28
+
 
 ### Unified UPSERT PR
 
