@@ -28,7 +28,8 @@ Things to discuss when "Next Sync" does not have enough items.
 - Duration: 20min
 - Responsible: Patrice
 - Link: https://github.com/cap-js/cds-dbs/pull/936
-- Decision:
+- Decision: add new `abap` service in `cds.requires` section (with creds) and try to fire queries against the "external" service
+after connecting to it via `cds.connect.to`
 
 ## 2024-10-30
 
