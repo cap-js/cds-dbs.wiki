@@ -16,6 +16,22 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### what about the regression in cds.ql?
+
+- Duration: 10
+- Responsible: Daniel
+- Link: https://github.com/cap-js/cds-dbs/issues/968
+- Decision:
+
+### ABAP SQL Service as secondary connection; what/where to do what?
+
+- Duration: 20min
+- Responsible: Patrice
+- Link: https://github.com/cap-js/cds-dbs/pull/936
+- Decision:
+
+## 2024-10-30
+
 ### path expressions within infix filters
 
 #### **Problem:**
