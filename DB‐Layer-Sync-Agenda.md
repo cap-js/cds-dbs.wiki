@@ -19,7 +19,7 @@ Things to discuss when "Next Sync" does not have enough items.
 ### wildcard expand + group by doesn't skip expand anymore
 
 - Duration: 10
-- Responsible: Daniel
+- Responsible: Patrice / Johannes
 - Link: https://github.com/cap-js/cds-dbs/pull/990
 - Decision: 
 
