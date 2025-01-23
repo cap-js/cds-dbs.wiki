@@ -16,12 +16,49 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### wildcard expand + group by doesn't skip expand anymore
+
+- Duration: 10
+- Responsible: Daniel
+- Link: https://github.com/cap-js/cds-dbs/pull/990
+- Decision: 
+
+### path expressions inside filter of scoped queries
+
+needed for deep authorization according to Vitaly
+
+- Duration: 10
+- Responsible: Patrice
+- Link: https://github.com/cap-js/cds-dbs/pull/991
+- Decision:
+
+### path expressions inside filter of scoped queries
+
+needed for deep authorization according to Vitaly
+
+- Duration: 10
+- Responsible: Patrice
+- Link: https://github.com/cap-js/cds-dbs/pull/991
+- Decision:
+
+### Collate ruins HANA perfomance?
+
+quite some discussion going on in the issue, what is the state of this issue?
+
+- Duration: 10
+- Responsible: Bob, David …
+- Link: https://github.com/cap-js/cds-dbs/issues/965
+- Decision:
+
+
+## 2025-01-13
+
 ### what about the regression in cds.ql?
 
 - Duration: 10
 - Responsible: Daniel
 - Link: https://github.com/cap-js/cds-dbs/issues/968
-- Decision:
+- Decision: technically incompatible but wont fix → explanation in issue
 
 ### ABAP SQL Service as secondary connection; what/where to do what?
 
