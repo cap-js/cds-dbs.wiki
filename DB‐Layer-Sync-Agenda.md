@@ -18,6 +18,10 @@ Things to discuss when "Next Sync" does not have enough items.
 
 ### wildcard expand + group by doesn't skip expand anymore
 
+we removed the expand on purpose: https://github.com/cap-js/cds-dbs/pull/923
+This issue originated from a problem with `$apply` → I'd vote not to mixin OData logic into
+the dbs-core
+
 - Duration: 10
 - Responsible: Patrice / Johannes
 - Link: https://github.com/cap-js/cds-dbs/pull/990
