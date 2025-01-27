@@ -36,15 +36,6 @@ needed for deep authorization according to Vitaly
 - Link: https://github.com/cap-js/cds-dbs/pull/991
 - Decision:
 
-### path expressions inside filter of scoped queries
-
-needed for deep authorization according to Vitaly
-
-- Duration: 10
-- Responsible: Patrice
-- Link: https://github.com/cap-js/cds-dbs/pull/991
-- Decision:
-
 ### Collate ruins HANA perfomance?
 
 quite some discussion going on in the issue, what is the state of this issue?
