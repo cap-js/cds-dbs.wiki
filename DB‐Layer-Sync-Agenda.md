@@ -16,6 +16,13 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### Placeholder Topic
+
+- Duration:
+- Responsible:
+- Link:
+- Decision:
+
 ## 2025-01-20
 
 ### wildcard expand + group by doesn't skip expand anymore
