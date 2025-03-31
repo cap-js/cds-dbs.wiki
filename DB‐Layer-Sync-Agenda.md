@@ -16,6 +16,8 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+## 2025-01-20
+
 ### wildcard expand + group by doesn't skip expand anymore
 
 we removed the expand on purpose: https://github.com/cap-js/cds-dbs/pull/923
@@ -25,7 +27,7 @@ the dbs-core
 - Duration: 10
 - Responsible: Patrice / Johannes
 - Link: https://github.com/cap-js/cds-dbs/pull/990
-- Decision: 
+- Decision: This will be done in the OData adapter with next major and removed from CQN4SQL
 
 ### path expressions inside filter of scoped queries
 
@@ -34,7 +36,7 @@ needed for deep authorization according to Vitaly
 - Duration: 10
 - Responsible: Patrice
 - Link: https://github.com/cap-js/cds-dbs/pull/991
-- Decision:
+- Decision: PARKED - first we cover @assert.constraint
 
 ### Collate ruins HANA perfomance?
 
