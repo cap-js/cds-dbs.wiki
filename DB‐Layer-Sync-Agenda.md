@@ -16,12 +16,11 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
-### Placeholder Topic
+### [reCAP] brain storming for session `deep dive into @cap-js/databases` (20 min presentation)
 
-- Duration:
-- Responsible:
-- Link:
-- Decision:
+- Duration: 20 min
+- Responsible: Patrice
+- Ideas:
 
 ## 2025-01-20
 
