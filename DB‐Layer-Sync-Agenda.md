@@ -22,6 +22,11 @@ Things to discuss when "Next Sync" does not have enough items.
 - Responsible: Patrice
 - Ideas:
 
+### we have about [80 open PRs](https://github.com/cap-js/cds-dbs/pulls), lets see if we can close/merge/update
+
+- Duration: 20 min
+- Responsible: Patrice
+
 ## 2025-01-20
 
 ### wildcard expand + group by doesn't skip expand anymore
