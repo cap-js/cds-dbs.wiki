@@ -16,6 +16,31 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### The cql-function `round`, behaves different depending on which DB used. SQlite e.g. does not have a negative precision:
+
+HANA:
+
+```js
+> await SELECT.one(Books).columns(`round(16.16, -1)`)
+{ round: 20 }
+```
+
+SQlite:
+
+```js
+> await SELECT.one(Books).columns(`round(16.16, -1)`)
+{ round: 16 }
+```
+
+Our goal was to increase testability by providing identical semantics for _some_ OData functions.
+The OData definition of `round` is much easier, so we should probably adhere [to the spec](https://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part2-url-conventions.html#sec_round). DB native `round` can still be leveraged
+by using uppercase variant `ROUND`
+
+
+- Duration: 5 min
+- Responsible: Patrice
+- Decision:
+
 ### [reCAP] brain storming for session `deep dive into @cap-js/databases` (20 min presentation)
 
 - Duration: 20 min
