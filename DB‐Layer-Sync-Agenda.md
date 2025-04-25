@@ -32,9 +32,10 @@ SQlite:
 { round: 16 }
 ```
 
-Our goal was to increase testability by providing identical semantics for _some_ OData functions.
-The OData definition of `round` is much easier, so we should probably adhere [to the spec](https://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part2-url-conventions.html#sec_round). DB native `round` can still be leveraged
-by using uppercase variant `ROUND`
+Options:
+
+- The OData definition of `round` is much easier, so we could adhere [to the spec](https://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part2-url-conventions.html#sec_round).
+- Use the SAP HANA semantics for `ROUND` for _all_ DBs (as requested by e.g. AFC)
 
 
 - Duration: 5 min
