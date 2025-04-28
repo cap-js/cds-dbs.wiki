@@ -16,6 +16,22 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### [reCAP] brain storming for session `deep dive into @cap-js/databases` (20 min presentation)
+
+- Duration: 20 min
+- Responsible: Patrice
+- Ideas:
+  - People should be made aware of the power of path expressions… We should collect samples which illustrate this fact in an understandable
+manner. E.g.: scoped queries, expands/inlines and of course classic path traversion
+  - …
+
+### we have about [80 open PRs](https://github.com/cap-js/cds-dbs/pulls), lets see if we can close/merge/update
+
+- Duration: 20 min
+- Responsible: Patrice
+
+### 2025-04-28
+
 ### The cql-function `round`, behaves different depending on which DB used. SQlite e.g. does not have a negative precision:
 
 HANA:
@@ -42,16 +58,6 @@ Options:
 - Responsible: Patrice
 - Decision: This is the **OData** `round` function and therefore the hana implementation should be adjusted…
 
-### [reCAP] brain storming for session `deep dive into @cap-js/databases` (20 min presentation)
-
-- Duration: 20 min
-- Responsible: Patrice
-- Ideas:
-
-### we have about [80 open PRs](https://github.com/cap-js/cds-dbs/pulls), lets see if we can close/merge/update
-
-- Duration: 20 min
-- Responsible: Patrice
 
 ## 2025-01-20
 
