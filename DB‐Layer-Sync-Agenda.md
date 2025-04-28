@@ -40,7 +40,7 @@ Options:
 
 - Duration: 5 min
 - Responsible: Patrice
-- Decision:
+- Decision: This is the **OData** `round` function and therefore the hana implementation should be adjusted…
 
 ### [reCAP] brain storming for session `deep dive into @cap-js/databases` (20 min presentation)
 
