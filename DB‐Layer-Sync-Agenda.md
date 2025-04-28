@@ -23,6 +23,7 @@ Things to discuss when "Next Sync" does not have enough items.
 - Ideas:
   - People should be made aware of the power of path expressions… We should collect samples which illustrate this fact in an understandable
 manner. E.g.: scoped queries, expands/inlines and of course classic path traversion
+  - streaming
   - …
 
 ### we have about [80 open PRs](https://github.com/cap-js/cds-dbs/pulls), lets see if we can close/merge/update
