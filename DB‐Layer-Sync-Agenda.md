@@ -34,7 +34,7 @@ SQlite:
 
 Options:
 - The OData definition of `round` is much easier, so we could adhere [to the spec](https://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part2-url-conventions.html#sec_round).
-- Use the SAP HANA semantics for `ROUND` for _all_ DBs (as requested by e.g. AFC)
+- Use the [SAP HANA semantics](https://help.sap.com/docs/HANA_SERVICE_CF/7c78579ce9b14a669c1f3295b0d8ca16/20e6a27575191014bd54a07fd86c585d.html) for `ROUND` for _all_ DBs (as requested by e.g. AFC)
 
 ---
 
