@@ -34,6 +34,7 @@ manner. E.g.: scoped queries, expands/inlines and of course classic path travers
   - …
 
 **Patrice**:
+ - calculated elements
  - path expressions (incl. scoped queries)
  - expands
  - `@assert.constraint`
