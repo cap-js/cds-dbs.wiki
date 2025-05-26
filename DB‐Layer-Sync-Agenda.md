@@ -16,15 +16,29 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### `V1` downports via `release-please`
+
+- Responsible: Patrice
+- [PR](https://github.com/cap-js/cds-dbs/pull/1208)
+
+
 ### [reCAP] brain storming for session `deep dive into @cap-js/databases` (20 min presentation)
 
 - Duration: 20 min
-- Responsible: Patrice
+- Responsible: Patrice & Bob
 - Ideas:
   - People should be made aware of the power of path expressions… We should collect samples which illustrate this fact in an understandable
 manner. E.g.: scoped queries, expands/inlines and of course classic path traversion
   - streaming
   - …
+
+**Patrice**:
+ - path expressions (incl. scoped queries)
+ - expands
+ - `@assert.constraint`
+
+**Bob**:
+ - …
 
 ### we have about [80 open PRs](https://github.com/cap-js/cds-dbs/pulls), lets see if we can close/merge/update
 
