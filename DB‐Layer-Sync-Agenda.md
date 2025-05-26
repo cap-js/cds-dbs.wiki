@@ -20,6 +20,7 @@ Things to discuss when "Next Sync" does not have enough items.
 
 - Responsible: Patrice
 - [PR](https://github.com/cap-js/cds-dbs/pull/1208)
+- Decision: Do it, but make sure `v1` is not latest. 
 
 
 ### [reCAP] brain storming for session `deep dive into @cap-js/databases` (20 min presentation)
