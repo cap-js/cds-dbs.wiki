@@ -33,14 +33,22 @@ manner. E.g.: scoped queries, expands/inlines and of course classic path travers
   - streaming
   - …
 
-**Patrice**:
- - calculated elements
+**Patrice** (CAP Services clean querying, bc of DB pushdown):
  - path expressions (incl. scoped queries)
- - expands
- - `@assert.constraint`
+ - nested projections (inline / expand (with infix filter and query props))
+   + `books[title eq 'foo']{ … } === books[where title eq 'foo']{ … } === books { … } where title eq 'foo'`
+   + `books[order by title limit 10]{ … } === books { … } order by title limit 10`
+   + `author[name eq 'poe']{ books[order by title] { … } }`
+ - calculated elements
+ - teaser `@assert.constraint` and make some noise for Steffen's presentation
 
 **Bob**:
- - …
+ - streaming (revisit again, cds API not yet available)
+ - layout general architecture of our database services (mention pushdown again)
+ - performance comparison (with SFlight?)
+   + less statements
+   + faster queries
+   + DB works harder
 
 ### we have about [80 open PRs](https://github.com/cap-js/cds-dbs/pulls), lets see if we can close/merge/update
 
