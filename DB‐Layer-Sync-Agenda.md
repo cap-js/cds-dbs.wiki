@@ -33,7 +33,9 @@ manner. E.g.: scoped queries, expands/inlines and of course classic path travers
   - streaming
   - …
 
-**Patrice** (CAP Services clean querying, bc of DB pushdown):
+**Bob** starts with outlining general architecture of our database services https://github.com/cap-js/docs/pull/1667/files **~5mins**
+
+**Patrice** continues with `cds repl` **~10mins**:
  - path expressions (incl. scoped queries)
  - nested projections (inline / expand (with infix filter and query props))
    + `books[title eq 'foo']{ … } === books[where title eq 'foo']{ … } === books { … } where title eq 'foo'`
@@ -42,10 +44,12 @@ manner. E.g.: scoped queries, expands/inlines and of course classic path travers
  - calculated elements
  - teaser `@assert.constraint` and make some noise for Steffen's presentation
 
-**Bob**:
+→ Patrice shows CAP CQN -> SQL Compliant CQN Transformation → Handover to Bob for the `toSQL` part
+→ prepare SQLs upfront, remove gluecode
+
+**Bob** **~5mins**:
  - streaming (revisit again, cds API not yet available)
- - layout general architecture of our database services (mention pushdown again)
- - performance comparison (with SFlight?)
+ - performance comparison (with ~~SFlight~~ bookshop because we should use the same samples)
    + less statements
    + faster queries
    + DB works harder
