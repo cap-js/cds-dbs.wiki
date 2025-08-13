@@ -16,6 +16,11 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+### Write through view
+
+- Responsible: Bob
+- Follow up on behavior compare to `java` as [documented](https://cap.cloud.sap/docs/java/working-with-cql/query-execution#updatable-views)
+
 ### `V1` downports via `release-please`
 
 - Responsible: Patrice
