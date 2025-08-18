@@ -18,6 +18,11 @@ Things to discuss when "Next Sync" does not have enough items.
 
 ### Write through view
 
+- Responsible: Johannes
+- Discussed for data federation. Can we detect unmodeled properties during insert?
+
+### Write through view
+
 - Responsible: Bob
 - Follow up on behavior compare to `java` as [documented](https://cap.cloud.sap/docs/java/working-with-cql/query-execution#updatable-views)
 
