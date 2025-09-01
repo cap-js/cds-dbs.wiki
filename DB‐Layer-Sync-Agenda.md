@@ -21,10 +21,22 @@ Things to discuss when "Next Sync" does not have enough items.
 - Responsible: Johannes
 - Discussed for data federation. Can we detect unmodeled properties during insert?
 
+## 2025-09-01
+
 ### Write through view
 
 - Responsible: Bob
 - Follow up on behavior compare to `java` as [documented](https://cap.cloud.sap/docs/java/working-with-cql/query-execution#updatable-views)
+
+### (deep) `@cds.search`
+
+- Responsible: Patrice
+- Issue: due to `left join` searching across `to-many` relations may result in duplicate search results
+- Decision: push the search down to a subquery, match results with `(ID1, ID2) in ( <search subquery> )`
+
+
+
+## 2025-08-25
 
 ### `V1` downports via `release-please`
 
