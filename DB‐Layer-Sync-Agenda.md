@@ -16,12 +16,12 @@ Things to discuss when "Next Sync" does not have enough items.
 --------------------
 ## Next Sync
 
+## 2025-09-01
+
 ### Unmodeled properties during INSERT
 
 - Responsible: Johannes
 - Discussed for data federation. Can we detect unmodeled properties during insert?
-
-## 2025-09-01
 
 ### Write through view
 
