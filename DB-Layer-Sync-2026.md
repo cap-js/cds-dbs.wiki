@@ -13,7 +13,7 @@ Please add new topics __at the top__ of the document under [Topic Pool](#topic-p
 
 Things to discuss when "Next Sync" does not have enough items.
 
-### Review and understand `resolveView`
+### Review/Discuss`resolveView`
 
 - Duration: ?
 - Responsible: All
